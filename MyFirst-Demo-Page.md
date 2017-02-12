@@ -5,6 +5,5 @@
 Some text
 Now add list
 
-* item1::
-This is new Item
-* item2
+* item1
+abc
