@@ -3,7 +3,5 @@
 
 ## enb
 Some text
-Now add list
+`Now add list`
 
-
-$ My line of text ... 
