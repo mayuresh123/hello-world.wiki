@@ -6,4 +6,4 @@ Some text
 Now add list
 
 * item1
-`abc`
+`.abc`
