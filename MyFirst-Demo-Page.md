@@ -5,7 +5,5 @@
 Some text
 Now add list
 
-* item1
-&nbsp;
-````
->> abc    
+
+$\qquad$ My line of text ... 
