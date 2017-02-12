@@ -6,7 +6,5 @@ Some text
 Now add list
 
 * item1::
-    This is new Item
-    Following is code
-    > this is code
+This is new Item
 * item2
