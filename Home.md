@@ -15,12 +15,12 @@ Now, to enable authentication you need to add remote hosts to list of trusted ho
 
 To do so execute command:
 >
-> PS> winrm set winrm/config/client/auth '@{Basic="true"}'
+> PS> **winrm set winrm/config/client/auth '@{Basic="true"}'**
 
-> PS> winrm set winrm/config/service/auth '@{Basic="true"}'
+> PS> **winrm set winrm/config/service/auth '@{Basic="true"}'**
 
-> PS> winrm set winrm/config/service '@{AllowUnencrypted="true"}'
+> PS> **winrm set winrm/config/service '@{AllowUnencrypted="true"}'**
 
-> PS> winrm s winrm/config/client '@{TrustedHosts="*"}'
+> PS> **winrm s winrm/config/client '@{TrustedHosts="*"}'**
 
-> _'*' specifies access to all reachable hosts, otherwise remote computer hostname can also be specified._
+> _**'*'** specifies access to all reachable hosts, otherwise remote computer hostname can also be specified._
