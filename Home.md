@@ -1,10 +1,6 @@
-### header 3
-This is summary
-```
+### Enable WinRM
+````
 PS> command
 
-this is command summary
-```
-
-
-
+This is summary
+````
