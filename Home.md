@@ -22,5 +22,4 @@ To do so execute command:
 > PS> winrm set winrm/config/service '@{AllowUnencrypted="true"}'
 
 > PS> winrm s winrm/config/client '@{TrustedHosts="*"}'
->
-	_"*" specifies access to all reachable hosts, otherwise remote computer hostname can also be specified._
+> _* specifies access to all reachable hosts, otherwise remote computer hostname can also be specified._
