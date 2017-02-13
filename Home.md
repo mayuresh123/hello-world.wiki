@@ -2,5 +2,5 @@
 This is summary
 
 ````PS> command 
-this is command summary````
+\nthis is command summary````
 
