@@ -4,7 +4,6 @@ Also when using ansible ansible would use "PyWinRM" inside so it would also requ
 
 ````
 PS> winrm quickconfig (or abbr. winrm qc)
-
 This will start winrm service and configure a listener 
 for ports that send and receive WS-Management protocol messages.
 ````
