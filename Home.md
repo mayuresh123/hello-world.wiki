@@ -25,12 +25,19 @@ To do so execute command:
 
 > _**'*'** specifies access to all reachable hosts, otherwise remote computer hostname can also be specified._
 
-[windows]
-Hostname/IPAddress
+> [windows]
 
-[windows:vars]
-ansible_user=UserName
-ansible_password=Passw0rd
-ansible_port=5985
-ansible_connection=winrm
-ansible_winrm_server_cert_validation=ignore
+> Hostname/IPAddress
+>
+>
+> [windows:vars]
+
+> ansible_user=UserName
+
+> ansible_password=Passw0rd
+
+> ansible_port=5985
+
+> ansible_connection=winrm
+
+> ansible_winrm_server_cert_validation=ignore
