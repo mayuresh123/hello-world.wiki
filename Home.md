@@ -9,7 +9,7 @@ Also when using ansible would use "PyWinRM" inside so it would also require WinR
 
 ### Enable Windows PowerShell remoting
 Steps:
-> PS> Enable-PSRemoting -Force
+> PS> **Enable-PSRemoting -Force**
 
 Now, to enable authentication you need to add remote hosts to list of trusted hosts.
 
@@ -24,3 +24,20 @@ To do so execute command:
 > PS> **winrm s winrm/config/client '@{TrustedHosts="*"}'**
 
 > _**'*'** specifies access to all reachable hosts, otherwise remote computer hostname can also be specified._
+
+[windows]
+
+Hostname/IPAddress
+
+
+[windows:vars]
+
+ansible_user=UserName
+
+ansible_password=Passw0rd
+
+ansible_port=5985
+
+ansible_connection=winrm
+
+ansible_winrm_server_cert_validation=ignore
