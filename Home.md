@@ -25,7 +25,7 @@ To do so execute command:
 
 > _**'*'** specifies access to all reachable hosts, otherwise remote computer hostname can also be specified._
 
-> [windows]
+> [windows]->->
 > Hostname/IPAddress
 > [windows:vars]
 > ansible_user=UserName
